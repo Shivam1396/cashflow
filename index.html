@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cash Compass - small business cash flow</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Cash Compass</h1><p id="sub">Loading your numbers…</p></header>
+<nav>
+ <button class="tab on" data-t="overview">Overview</button>
+ <button class="tab" data-t="ar">Money owed to you</button>
+ <button class="tab" data-t="ap">Bills you owe</button>
+ <button class="tab" data-t="txn">Cash movements</button>
+ <button class="tab" data-t="audit">Invoice audit trail</button>
+ <button class="tab" data-t="log">What we cleaned</button>
+</nav>
+<main>
+ <section id="overview" class="on">
+  <p class="hello" id="hello"></p>
+  <div class="cards" id="cards"></div>
+  <h2>Money in and out, month by month</h2>
+  <div class="wrap"><svg id="chart" viewBox="0 0 760 340" width="100%" role="img" aria-label="Monthly inflows and outflows"></svg></div>
+  <h2>Late payments from customers</h2><div class="wrap" id="lateAR"></div>
+  <h2>Late bills to suppliers</h2><div class="wrap" id="lateAP"></div>
+  <h2>How late is the money you're owed?</h2><div class="wrap" id="aging"></div>
+ </section>
+ <section id="ar"><div class="bar"><h2 style="margin:0">Money owed to you (invoices)</h2><button class="b" onclick="openForm('doc','AR')">+ New invoice</button></div><div class="wrap" id="arT"></div></section>
+ <section id="ap"><div class="bar"><h2 style="margin:0">Bills you owe (suppliers)</h2><button class="b" onclick="openForm('doc','AP')">+ New bill</button></div><div class="wrap" id="apT"></div></section>
+ <section id="txn"><div class="bar"><h2 style="margin:0">Cash movements</h2><button class="b" onclick="openForm('txn')">+ Record payment / receipt</button></div><div class="wrap" id="txnT"></div></section>
+ <section id="audit"><h2 style="margin-top:0">Follow an invoice from start to finish</h2>
+  <div class="bar" style="justify-content:flex-start"><input id="auditId" placeholder="e.g. INV-1004 or BILL-505" style="max-width:260px"><button class="b" onclick="loadAudit($('#auditId').value.trim())">Show trail</button></div><div id="auditOut"><p class="empty">Pick an invoice or bill above, or press “Audit” on any row.</p></div></section>
+ <section id="log"><h2 style="margin-top:0">Everything the cleaning step fixed or flagged</h2><div class="wrap" id="logT"></div></section>
+</main>
+<dialog id="dlg"><form method="dialog" id="frm"><h3 id="dTitle" style="margin-top:0"></h3><div id="fields"></div><div class="err" id="err"></div>
+ <div style="display:flex;gap:8px;margin-top:16px"><button class="b" type="submit">Save</button><button class="b ghost" type="button" onclick="dlg.close()">Cancel</button></div></form></dialog>
+<script src="app.js"></script></body></html>

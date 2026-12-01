@@ -1,0 +1,45 @@
+:root{--ink:#111;--soft:#666;--line:#111;--faint:#e6e6e6;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Georgia,"Times New Roman",serif}
+h1,h2,h3,button,input,select,th,.pill,.tab{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+header{border-bottom:2px solid var(--ink);padding:28px 5vw 18px}
+header h1{margin:0;font-size:1.7rem;letter-spacing:-.02em}
+header p{margin:6px 0 0;color:var(--soft)}
+nav{display:flex;gap:6px;padding:12px 5vw;border-bottom:1px solid var(--faint);flex-wrap:wrap}
+.tab{background:none;border:1px solid transparent;padding:8px 14px;border-radius:999px;cursor:pointer;font-size:.9rem;color:var(--ink)}
+.tab:hover{border-color:var(--ink)}
+.tab.on{background:var(--ink);color:#fff}
+main{padding:24px 5vw 60px;max-width:1150px}
+section{display:none}section.on{display:block}
+.hello{font-size:1.15rem;max-width:60ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:20px 0}
+.card{border:1.5px solid var(--ink);border-radius:10px;padding:16px}
+.card small{font-family:system-ui,sans-serif;color:var(--soft);text-transform:uppercase;letter-spacing:.06em;font-size:.7rem}
+.card b{display:block;font:600 1.6rem system-ui,sans-serif;margin:4px 0}
+.card span{color:var(--soft);font-size:.88rem}
+.card.dark{background:var(--ink);color:#fff}.card.dark small,.card.dark span{color:#bbb}
+h2{font-size:1.2rem;margin:30px 0 8px}
+.bar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:8px 0 14px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th{text-align:left;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;border-bottom:2px solid var(--ink);padding:8px 6px;color:var(--soft)}
+td{padding:9px 6px;border-bottom:1px solid var(--faint)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.wrap{overflow-x:auto}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.76rem;border:1.5px solid var(--ink)}
+.pill.overdue{background:var(--ink);color:#fff}.pill.paid{border-style:dashed;color:var(--soft);border-color:var(--soft)}
+button.b{background:var(--ink);color:#fff;border:1.5px solid var(--ink);border-radius:8px;padding:8px 14px;cursor:pointer;font-size:.88rem}
+button.b.ghost{background:#fff;color:var(--ink)}button.b.sm{padding:3px 9px;font-size:.78rem}
+button.b:hover{opacity:.8}
+dialog{border:2px solid var(--ink);border-radius:12px;padding:22px;width:min(420px,92vw)}
+dialog::backdrop{background:rgba(255,255,255,.75)}
+label{display:block;font:.8rem system-ui,sans-serif;margin:10px 0 3px;color:var(--soft)}
+input,select{width:100%;padding:8px;border:1.5px solid var(--ink);border-radius:7px;font-size:.95rem;background:#fff}
+.err{color:#000;background:var(--faint);padding:8px;border-radius:6px;margin-top:10px;font:.85rem system-ui,sans-serif;display:none}
+.timeline{border-left:2px solid var(--ink);margin:14px 0 14px 8px;padding-left:20px}
+.timeline div{margin:0 0 16px;position:relative}
+.timeline div:before{content:"";position:absolute;left:-27px;top:6px;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid var(--ink)}
+.timeline small{color:var(--soft);font-family:system-ui,sans-serif}
+.note{border:1px dashed var(--ink);border-radius:8px;padding:10px 12px;margin:6px 0;font-size:.9rem}
+.empty{color:var(--soft);font-style:italic}
+svg text{font-family:system-ui,sans-serif}
+@media(max-width:600px){header h1{font-size:1.4rem}}

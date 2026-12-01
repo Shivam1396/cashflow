@@ -1,0 +1,27 @@
+txn_id,date,type,party,ref_id,amount
+T001,2026-07-03,receipt,Acme Ltd,INV-1001,1200
+T002,2026-08-20,receipt,ACME Limited,INV-1002,800
+T003,2026-08-18,receipt,Brightway Studio,INV-1003,450.5
+T004,2026-09-10,receipt,Brightway Studios,INV-1004,300
+T005,2026-09-14,receipt,Cedar & Co,INV-1005,2300
+T006,2026-10-20,receipt,Cedar and Co.,INV-1006,1500
+T007,2026-10-12,receipt,Delta Foods Inc,INV-1007,980
+T008,2026-11-10,receipt,Acme Ltd,INV-1008,1750
+T009,2026-07-12,payment,Northwind Supplies,BILL-501,700
+T010,2026-09-03,payment,Northwind Supplies Ltd,BILL-502,950
+T011,2026-10-05,payment,City Power Co,BILL-503,320
+T012,2026-10-28,payment,City Power Company,BILL-504,340
+T013,2026-11-12,payment,PackRight LLC,BILL-505,1200
+T008,2026-11-10,receipt,Acme Ltd,INV-1008,1750
+T014,2026-11-15,receipt,Delta Foods,INV-1009,
+T015,2026-11-20,receipt,Mystery Buyer,INV-9999,500
+T016,31/13/2026,expense,Office Rent,,1500
+E001,2026-06-30,expense,Office Rent,,1500
+E002,2026-07-31,expense,Office Rent,,1500
+E003,2026-08-31,expense,Office Rent,,1500
+E004,2026-09-30,expense,Office Rent,,1500
+E005,2026-10-31,expense,Office Rent,,1500
+E006,2026-11-30,expense,Office Rent,,1500
+E007,2026-09-20,expense,Insurance Co,,640
+E008,2026-10-15,expense,Payroll Services,,2200
+E009,2026-11-15,expense,Payroll Services,,2200

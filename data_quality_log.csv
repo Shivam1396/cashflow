@@ -1,0 +1,23 @@
+source,record,issue,action
+sales_invoices,INV-1002,name 'ACME Limited' differs from standard,standardised to 'Acme Ltd'
+sales_invoices,INV-1004,name 'brightway studio.' differs from standard,standardised to 'Brightway Studio'
+sales_invoices,INV-1006,name 'Cedar and Co.' differs from standard,standardised to 'Cedar & Co'
+sales_invoices,INV-1008,name 'Acme Ltd.' differs from standard,standardised to 'Acme Ltd'
+sales_invoices,INV-1009,name 'Delta Foods' differs from standard,standardised to 'Delta Foods Inc'
+sales_invoices,INV-1010,name 'Brightway Studios' differs from standard,standardised to 'Brightway Studio'
+sales_invoices,INV-1004,duplicate ID (exact repeat row),removed
+sales_invoices,INV-1011,missing due date,set to issue date + 30 days
+sales_invoices,INV-1012,missing or invalid amount (-50.0),row removed
+sales_invoices,INV-1013,missing or invalid amount (nan),row removed
+sales_invoices,INV-1014,name 'ACME LTD' differs from standard,standardised to 'Acme Ltd'
+sales_invoices,INV-1014,same party/date/amount as INV-1008 (likely duplicate),removed
+supplier_bills,BILL-502,name 'NorthWind Supplies Ltd' differs from standard,standardised to 'Northwind Supplies'
+supplier_bills,BILL-504,name 'City Power Company' differs from standard,standardised to 'City Power Co'
+supplier_bills,BILL-506,name 'Packright' differs from standard,standardised to 'PackRight LLC'
+supplier_bills,BILL-502,duplicate ID (exact repeat row),removed
+supplier_bills,BILL-507,name 'City Power' differs from standard,standardised to 'City Power Co'
+supplier_bills,BILL-508,missing/invalid issue date,row removed
+cash_transactions,T008,duplicate transaction ID,removed
+cash_transactions,T014,missing or invalid amount,row removed
+cash_transactions,T015,"references INV-9999, which does not exist","kept, flagged as orphan"
+cash_transactions,T016,invalid date (31/13/2026),row removed
