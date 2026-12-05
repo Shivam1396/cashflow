@@ -7,7 +7,7 @@ from clean import norm_key, pretty  # noqa: re-uses the same name rules (also re
 
 AS_OF = os.environ.get("AS_OF", "2026-12-01")   # "today" for the demo data
 OPENING = float(os.environ.get("OPENING_BALANCE", 10000))  # assumed cash in bank on 1 June 2026
-ncjsvbsdvjsdbvj
+
 def connect():
     uri = os.environ.get("MONGO_URI", "mongodb://localhost:27017")
     try:
