@@ -11,7 +11,6 @@ log = []
 
 def note(source, row_id, issue, action):
     log.append({"source": source, "record": row_id, "issue": issue, "action": action})
- mnv n nf n
 def norm_key(name): 
     s = re.sub(r"[^a-z0-9 ]", " ", str(name).lower().replace("&", " and "))
     return " ".join(w for w in s.split() if w not in SUFFIX)
