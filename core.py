@@ -1,7 +1,7 @@
 """Summary maths shared by the web app and the report script."""
 import json
 import pandas as pd
-
+sdjnb sd sd
 def _records(df):
     return json.loads(df.to_json(orient="records"))
 
