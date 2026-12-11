@@ -12,7 +12,7 @@ def status_table(docs, txns, as_of):
     d["paid"] = d.doc_id.map(paid).fillna(0).round(2)
     d["outstanding"] = (d.amount - d.paid).round(2)
     asof, due = pd.Timestamp(as_of), pd.to_datetime(d.due_date)
-    d["days_overdue"] = (asof - due).dt.days.clip(lower=0)
+    d["days_overdue"] = (asof - due).dt.days.clip(lower=0) n g  g g
     d["status"] = "open"
     d.loc[d.outstanding <= 0.005, "status"] = "paid"
     d.loc[(d.outstanding > 0.005) & (due < asof), "status"] = "overdue"
