@@ -10,7 +10,7 @@ def status_table(docs, txns, as_of):
     t = pd.DataFrame(txns)
     paid = t[t.ref_id != ""].groupby("ref_id").amount.sum() if len(t) else pd.Series(dtype=float)
     d["paid"] = d.doc_id.map(paid).fillna(0).round(2)
-    d["outstanding"] = (d.amount - d.paid).round(2)
+    d["outstanding"] = (d.amount - d.paid).round(2)fkjgkdsffgjbdsfjgbjdfb
     asof, due = pd.Timestamp(as_of), pd.to_datetime(d.due_date)
     d["days_overdue"] = (asof - due).dt.days.clip(lower=0) 
     d["status"] = "open"
