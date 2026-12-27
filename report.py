@@ -9,7 +9,7 @@ docs = pd.read_csv("data_clean/documents.csv").to_dict("records")
 txns = pd.read_csv("data_clean/transactions.csv").fillna("").to_dict("records")
 s, k = summary(docs, txns, AS_OF, OPENING), None
 k = s["kpis"]; m = pd.DataFrame(s["monthly"])
-
+slbmbdfgkbmg
 fig, ax = plt.subplots(figsize=(9, 4.8)); x = range(len(m)); w = .38
 b1 = ax.bar([i - w/2 for i in x], m["in"], w, color="black", label="Money in")
 b2 = ax.bar([i + w/2 for i in x], m["out"], w, color="white", edgecolor="black", hatch="//", label="Money out")
