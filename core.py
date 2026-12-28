@@ -17,7 +17,7 @@ def status_table(docs, txns, as_of):
     d.loc[d.outstanding <= 0.005, "status"] = "paid"
     d.loc[(d.outstanding > 0.005) & (due < asof), "status"] = "overdue"
     return d
-
+ fvvlnafknjafnjfjajfjbahbvasbvjkabsjkbasjkbvkjasbjasvjaskjbjaksbjabsjv
 def monthly(txns):
     t = pd.DataFrame(txns)
     t["month"] = t.date.str[:7]
