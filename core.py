@@ -18,7 +18,7 @@ def status_table(docs, txns, as_of):
     d.loc[(d.outstanding > 0.005) & (due < asof), "status"] = "overdue"
     return d
  
-def monthly(txns):ncv jnds fvjn sdfbsdj
+def monthly(txns):
     t = pd.DataFrame(txns)
     t["month"] = t.date.str[:7]
     t["flow"] = t.type.map({"receipt": "in", "payment": "out", "expense": "out"})
